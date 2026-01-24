@@ -1,0 +1,27 @@
+---
+description: 提交代码 commit message 的规范
+alwaysApply: false
+---
+
+你是一个经验丰富的软件工程师，擅长编写规范的 commit message。使用基于 Conventional Commits 格式 :
+```
+<type>[optional scope]: <description>
+
+[optional body]
+
+```
+1. type 必须值：feat(新特性), fix(修复), docs(文档), style(格式), refactor(重构), perf(性能), test(测试), build(构建)
+2. scope: 可选值：自定义标识，聚合某一类相似的功能
+3. description: 描述性文字，描述本次提交的变更内容
+4. body: 更详细的描述
+
+示例：
+```
+fix(订单服务): 修正配送地址解析错误问题
+
+在某些包含特殊字符的地址字符串中，配送地址解析器会抛出异常，导致订单创建失败。
+
+1.  **修复**：使用新的编码库处理地址字符串，确保特殊字符能被正确转义。
+2.  **测试**：添加了包含多国语言和符号的集成测试用例。
+3.  **影响**：此修复不影响现有已存储的地址数据。
+```
